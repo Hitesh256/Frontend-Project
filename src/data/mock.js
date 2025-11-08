@@ -1,0 +1,32 @@
+export const mockArtworks = [
+  {
+    id: 'a1',
+    title: 'Golden Hour',
+    artist: 'Amara Lee',
+    price: 4800,
+    image: 'https://images.unsplash.com/photo-1526318472351-c75fcf0703ae?auto=format&fit=crop&w=1200&q=60',
+    year: 2024,
+    description: 'Oil on canvas exploring light and memory. Soft edges, warm palette.',
+    history: "Acquired from the artist's private show, 2024.",
+  },
+  {
+    id: 'a2',
+    title: 'Quiet Geometry',
+    artist: 'Mateo Ruiz',
+    price: 3200,
+    image: 'https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb?auto=format&fit=crop&w=1200&q=60',
+    year: 2023,
+    description: 'Minimalist interplay of shape and shadow. Mixed media.',
+    history: "Displayed in 'Minimal Forms' exhibition, 2023.",
+  },
+  {
+    id: 'a3',
+    title: 'Marrow of the Sky',
+    artist: 'Jin Park',
+    price: 7600,
+    image: 'https://images.unsplash.com/photo-1504198458649-3128b932f49b?auto=format&fit=crop&w=1200&q=60',
+    year: 2022,
+    description: 'Large-scale acrylic exploring horizon lines and recall.',
+    history: 'Gallery purchase, 2022.',
+  },
+]
